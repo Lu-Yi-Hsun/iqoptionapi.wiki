@@ -194,14 +194,8 @@ from iqoptionapi.stable_api import IQ_Option
 from argparse import ArgumentParser
 import pandas as pd
 import userdata
-
-import numpy as np
-import scipy.optimize as opt
-from sklearn.utils import resample
-import matplotlib.pyplot as plt
-from dateutil.relativedelta import relativedelta
 import pyrenko
-import talib
+
 
 ## How to use python renko.py -a USDJPY -i 300
 
